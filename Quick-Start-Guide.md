@@ -41,6 +41,11 @@ Press the `Arrow` menu button on the top left corner and select `Preferences`.
 > and if you save an open project, after change in the work directory path
 > it will be regarded as a new project.
 
+Project are saved with `.arrow-project` file extension.
+By default they are binary but you can customize Arrow to 
+[save project files formatted as text/json by default](../build-from-source#using-json-as-default-project-file-format)
+which makes the saved data textual with the same extension.
+> Vesions next to v1.0.0 will have a GUI Preference for this.
 
 ## Nodes and Graphs
 
