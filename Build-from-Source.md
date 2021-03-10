@@ -9,19 +9,30 @@ The official comprehensive Godot documentation shows you how:
 [Exporting Godot Projects](https://docs.godotengine.org/en/stable/getting_started/step_by_step/exporting.html).
 
 
-## Quick Tips
+## Things You may Customize
 
 
-### Running Without Building
+### Using `.Json` as Default Project File format
+**More VCS Friendliness**
 
-You may download the [Godot Editor](https://godotengine.org/download/)
-for your platform, extract it to the source directory and run it.
-> Godot editor comes as a single executable file.
+Besides exporting projects as `.json` and using them in version control,
+There is a way to make Arrow save project files formatted as text/json by default.
 
-This way you don't need to export Arrow.
-Godot editor detects the project and runs it (in debug-mode.)
-Functionalities remain the same as releases.
+Head to `./scripts/settings.gd` and find the following line:
 
-Running it via some sort of terminal, you can see a lot of internal debug
-messages printed, in case you are interested.
+```GDScript
+const USE_JSON_FOR_PROJECT_FILES = false #...
+```
 
+then set it to `true`.
+
+> The project files will keep the same `.arrow-project` extension but are actually `json`.
+
+> This feature is planed to be a `Preference` (GUI) in the next releases.
+
+> CAUTION!  
+> *Arrow v1.0.0* handles only one project file format,
+> so if you have projects already listed and intend to switch from binary to `.json`,
+> first export your projects as `.json` so you can re-import them later.
+> Opening listed projects of another format in the v1.0.0 makes the app crash
+> so remove them from the list.  
