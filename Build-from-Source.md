@@ -35,4 +35,4 @@ then set it to `true`.
 > so if you have projects already listed and intend to switch from binary to `.json`,
 > first export your projects as `.json` so you can re-import them later.
 > Opening listed projects of another format in the v1.0.0 makes the app crash
-> so remove them from the list.  
+> so remove them from the list. It will auto-detect with no problem in the next versions.  
