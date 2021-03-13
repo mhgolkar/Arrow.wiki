@@ -96,7 +96,7 @@ Snapshots can be edited in the preview mode but changes are *volatile*,
 unless stored by taking another snapshot of the edited snapshot.
 
 > Snapshots are not currently saved with the project, but you can `preview`
-> then save them as a *copy* via `Inspector > Project > More ...`
+> then save them as a *copy* via `Inspector > Project > Export`
 
 > `Save a Copy` function always saves what is loaded in the editor,
 > whether it's the main working draft or a previewed snapshot.
@@ -124,7 +124,7 @@ so play with ease of mind.
 
 ## Exporting
 
-When a project is open, you can export it via `Inspector > Project > More ...`
+When a project is open, you can export it via `Inspector > Project > Export`
 
 Arrow supports `.json` and `.html` exports.
 
@@ -146,4 +146,5 @@ and/or use it as a database of your game content.
     + Grab a panel's title-bar to move it
     > When panels overlap, grabbing title-bar of any panel will take it
     > to the top layer above others.
+
 
