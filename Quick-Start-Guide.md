@@ -41,7 +41,7 @@ Press the `Arrow` menu button on the top left corner and select `Preferences`.
 > and if you save an open project, after change in the work directory path
 > it will be regarded as a new project.
 
-Project are saved with `.arrow-project` file extension.
+Projects are saved with `.arrow-project` file extension.
 
 Since Arrow v1.0.1, users can choose
 whether saved data shall be formatted as textual (JSON) or binary (Godot variants),
