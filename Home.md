@@ -1,15 +1,24 @@
 Welcome to the Arrow wiki!
 
 
-## Table of Contents
+## Getting Started ?
+
+Following documents are good reads if you are starting:
 
 [Quick Start Guide](./quick-start-guide)
 
 [Keyboard & Mouse Shortcuts](./shortcuts)
 
-[CLI Arguments](./cli-arguments)
+[Tips & Tricks](./tips-and-tricks)
+
+
+## Technical Docs
+
+[Contribution](./contribution)
 
 [Build from Source](./build-from-source)
 
-[Contribution](./contribution)
+[CLI Arguments](./cli-arguments)
+
+[Project Data Structure](./project-data-structure)
 
