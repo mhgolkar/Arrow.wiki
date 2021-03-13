@@ -3,7 +3,7 @@ Arrow's saved data and exports has the same structure.
 
 A project looks like this:
 
-```JSON
+```JS
 {
     "title": "The Project",
     "entry": 1, // The first node of the project to be played
@@ -40,7 +40,7 @@ and a value object having two string properties for the name and color of the ch
 
 Following pseudocode shows the structure of the resources tree:
 
-```JSON
+```JS
 {
     // ...,
     "resources": {
