@@ -1,7 +1,7 @@
 Arrow accepts following command-line arguments:
 
 
-## `--manual`
+## --manual
 
 Shows a brief manual similar to this document.
 
