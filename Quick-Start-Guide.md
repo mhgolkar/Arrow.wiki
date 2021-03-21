@@ -69,7 +69,7 @@ You can change play/execution order of nodes by connecting their slots
 To change how a node behaves, and its parameters,
 you can open a node in the *Node* tab of the *Inspector* panel by
 + Double Clicking on a Node
-+ or just select one if `Auto-Inspect` is on.
++ or just select one if `Auto-Inspection` is on.
 
 The parameters you can modify depends on type of the node;
 yet there are few common parameters:
@@ -81,6 +81,11 @@ yet there are few common parameters:
 
 Nodes *shall be updated* in order to keep changes,
 otherwise when you inspect another node, the changes are gone.
+
+Since Arrow v1.1.0, thanks to the Quick preference `Auto-Node-Update` (which is active by default,)
+inspected nodes get updated automatically
+when user inspects another node
+or unselects the current one by clicking on the grid or multiple selection.
 
 > Updating nodes changes in-memory data, to save them permanently, *save* the project.
 

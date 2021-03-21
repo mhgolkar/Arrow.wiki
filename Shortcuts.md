@@ -5,18 +5,27 @@ Here is a list of handy keyboard and mouse shortcuts:
 
 To open a node in the *Inspector* panel,
 simply Double Click on any Node,
-or just select one if `Auto-Inspect` option is active.
+or just select one if `Auto-Inspection` option is active.
 
-To toggle *Auto-Inspect* on or off, you can use
-`CTRL + U`
+To toggle *Auto-Inspection* on or off, you can use
++ `CTRL + I`
 shortcut or press the respective button on the status-bar.
 
 Other useful shortcuts related to the Inspector panel are:
 
 + `CTRL + Shift + minus (-)` resets Parameters to the last saved state of the inspected node
 + `CTRL + Shift + plus (+)` updates the node parameters
-+ `CTRL + I` toggles the Inspector panel
++ `CTRL + P` toggles the Inspector panel
 + `CTRL + \` changes the Grid view to focus on the inspected node
+
+Since Arrow v1.1.0, new *Auto-Node-Update* feature is added to the *Quick Preferences* and is *active by default*.
+
+Auto node update saves node parameter modifications (in-memory,)
+when user inspects another node or unselects the current one by clicking on the grid or multiple selection.
+
+> Quick Note: re-selecting a node will *reset* modified parameters
+
++ `CTRL + U` toggles Auto-Node-Update
 
 
 ## Grid (Graph) & Editor
