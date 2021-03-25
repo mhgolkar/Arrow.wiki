@@ -108,5 +108,5 @@ Projects are *JSON-compatible*, so complex data types are converted in textual s
 
 Generally, only one side of each graph connection (between nodes on the grid,) needs to keep the `io` data.
 
-Macros are scenes with `macro = true` property, which enjoy special tretments by the editor and runtimes. 
+Macros are scenes with `macro = true` property, which enjoy special treatments by the editor and runtimes. 
 

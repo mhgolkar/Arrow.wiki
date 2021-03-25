@@ -1,7 +1,7 @@
 Here is a list of handy keyboard and mouse shortcuts:
 
 
-## Inspecotr Panel
+## Inspector Panel
 
 To open a node in the *Inspector* panel,
 simply Double Click on any Node,
@@ -21,7 +21,7 @@ Other useful shortcuts related to the Inspector panel are:
 Since Arrow v1.1.0, new *Auto-Node-Update* feature is added to the *Quick Preferences* and is *active by default*.
 
 Auto node update saves node parameter modifications (in-memory,)
-when user inspects another node or unselects the current one by clicking on the grid or multiple selection.
+when user inspects another node or deselects the current one by clicking on the grid or multiple selection.
 
 > Quick Note: re-selecting a node will *reset* modified parameters
 
@@ -34,7 +34,7 @@ when user inspects another node or unselects the current one by clicking on the 
 + `CTRL + Q` or `F3` focuses on the query (search) input
 + `CTRL + 2` locates the next match on the grid
 + `CTRL + 1` locates the previous match
-+ `F11` toggles fullscreen
++ `F11` toggles full-screen
 + Grid Zoom:
     + `CTRL + Mouse-Wheel` to zoom in or out
     + `CTRL + Middle-Mouse-Button` to reset zoom

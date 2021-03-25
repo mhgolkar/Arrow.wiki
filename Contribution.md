@@ -1,7 +1,8 @@
+
 Thanks a lot for helping Arrow grow.
 
 I work on Arrow on a schedule.
-Some features may already be under developement,
+Some features may already be under development,
 so *please discuss the matter before pull request*,
 otherwise there is a big chance we may work on the same task at the same time.
 
@@ -16,7 +17,7 @@ There are tasks I'll be most grateful if you help me with:
 
     Creating runtimes in other languages or plugins for other engines will be of great help.
     
-    We have [Official HTML-JS Runtime][runtime-html-js] as a sample but we need more.
+    We have [Official HTML-JS Runtime][runtime-html-js], but we need more.
 
 + Tutorial Projects
 
@@ -26,7 +27,7 @@ There are tasks I'll be most grateful if you help me with:
 + Custom Node-Types
 
     Our official built-in node-types seem adequate, yet I'm sure you already have ideas for the new ones.
-    Please make them real and share them.
+    Please develop and share them.
     Brief documentation on how node-types can integrate to the app is currently only in the source,
     so check out `nodes`, `script_templates` and `runtimes` directories in case you're interested.
 

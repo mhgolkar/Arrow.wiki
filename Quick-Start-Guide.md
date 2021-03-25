@@ -35,7 +35,7 @@ or the platform-specific directory for the user local data.
 
 You can change work directory from `Preferences` panel.  
 
-Press the `Arrow` menu button on the top left corner and select `Preferences`.
+Press the `Arrow` menu button on the top-left corner and select `Preferences`.
 
 > Changing work directory won't move your project files,
 > and if you save an open project, after change in the work directory path
@@ -69,13 +69,13 @@ You can change play/execution order of nodes by connecting their slots
 To change how a node behaves, and its parameters,
 you can open a node in the *Node* tab of the *Inspector* panel by
 + Double Clicking on a Node
-+ or just select one if `Auto-Inspection` is on.
++ or just select one if `Auto-Inspection` (quick preference) is on.
 
 The parameters you can modify depends on type of the node;
 yet there are few common parameters:
 + UID: Name of the node which is editable but shall be *unique* throughout the project.
-+ Skip: Deactivates the node without removing it.
 + Node Notes: The arbitrary metadata you may add to any node (e.g. ToDo or Dev Notes.)
++ Skip: Deactivates the node without removing it.
 
 > Behavior of skipped nodes depend on their types.
 
@@ -85,22 +85,38 @@ otherwise when you inspect another node, the changes are gone.
 Since Arrow v1.1.0, thanks to the Quick preference `Auto-Node-Update` (which is active by default,)
 inspected nodes get updated automatically
 when user inspects another node
-or unselects the current one by clicking on the grid or multiple selection.
+or deselects the current one by clicking on the grid or multiple selection.
 
-> Updating nodes changes in-memory data, to save them permanently, *save* the project.
+> Note! Reselecting the same node will reset parameters to the last updated state.
+
+Updating nodes changes in-memory data, to save them permanently, *save* the project.
+
+
+## Variables and Characters
+
+Some node-types such as `User_Input` or `Dialog` need a `Variable` or a `Character`, to work properly.
+To make them, switch to the respective tab in the `Inspector` panel.
+You may need to use arrow buttons on the top-right corner of the panel to move the tabs into view.
+Then create a `new` entity.
+
+Note that any change in the created variables or characters need to be `set` to be updated in memory.
+
+To expose a variable in content-oriented node-types including `Dialog`, `Interaction`, `Content`, etc.
+place the variable name in curly brackets (e.g. `{HERO_NAME}`.)
+The Arrow console and compatible runtimes will replace it with current value of the variable.
 
 
 ## Snapshots: History of Changes
 
 Arrow currently *doesn't support continuous history* (Ctrl+Z.)
 
-We have `Snapshots`.
+We have `Snapshots` and `Node Modification History`.
 
 A snapshot of a project or a snapshot of another snapshot,
 can be taken, previewed or restored as the main working draft,
 in the `Project` tab of the `Inspector`.
 
-Snapshots can be edited in the preview mode but changes are *volatile*,
+Snapshots can be edited in the preview mode but changes are *volatile*
 unless stored by taking another snapshot of the edited snapshot.
 
 > Snapshots are not currently saved with the project, but you can `preview`
@@ -110,10 +126,17 @@ unless stored by taking another snapshot of the edited snapshot.
 > whether it's the main working draft or a previewed snapshot.
 
 
+Since v1.1.0 and introduction of `Auto-Node-Update` we also have `Node Modification History`.
+
+Arrow keeps track of the latest changes so if user deselects a node accidentally
+and gets an auto-update, the previously set (right) parameters won't be lost.
+You can restore history points using the back and fore buttons adjacent to the reset button of the node inspector.
+
+
 ## Test-Play (Console)
 
 You can use the `Console` panel to test-play your creation without exporting it.
-There are few buttons on the top right corner of the editor which open console
+There are few buttons on the top-right corner of the editor which open console
 and play from a special starting point.
 
 `PE` plays from the project's entry node.

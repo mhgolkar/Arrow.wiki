@@ -9,6 +9,10 @@ Following documents are good reads if you are starting:
 
 [Keyboard & Mouse Shortcuts](./shortcuts)
 
+[Navigation & Plot Management](./navigation-and-plot-management)
+
+[Variables and Logic (No-Code Programming)](./variables-and-logic)
+
 [Tips & Tricks](./tips-and-tricks)
 
 
