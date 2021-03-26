@@ -86,5 +86,5 @@ Though it's limited at the time and the final results may depend on the runtime 
 In other words you may get some BBCode blocks working only in the runtime (export.)
 
 `CSS` styling is another method with a lot of advance possibilities. For more information, check out
-the official [HTML-JS runtime](https://github.com/mhgolkar/Arrow/runtimes/html-js/).
+the official [HTML-JS runtime](https://github.com/mhgolkar/Arrow/tree/main/runtimes/html-js).
 
