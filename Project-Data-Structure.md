@@ -93,9 +93,9 @@ Following pseudocode shows the structure of the resources tree:
 ```
 
 There can be an optional `use` property (array) for each resource,
-indicating which other resources rely on this one.
+indicating which other (user) resources rely on this one.
 
-Another property `ref` complements `use` by listing all the used resources for any dependent resource.
+Another property `ref` complements `use` by listing all the used (referred) resources for any dependent resource.
 
 `use` and `ref` are implemented to safeguard continuities during operations such as node removals.
 
