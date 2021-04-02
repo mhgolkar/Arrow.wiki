@@ -61,9 +61,12 @@ Hi Luke!
 I'm RxD7; your robotic guide ...
 ```
 
-> You can use any name for your variables, but remember,
-> if you rename a variable Arrow will not change the exposed variable name in the contents for you.
-> The feature is planned but be careful until further notice.
+> You can use any name for your variables,
+> though editor may modify it a little to make it exposure safe
+> (i.e. removing curly brackets, and dots.)
+
+> To make things smoother, since v1.2.0, if you rename a variable
+> Arrow *will* change all the instance of the exposed variable for you automatically.
 
 
 ## Condition Nodes

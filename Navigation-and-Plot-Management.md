@@ -73,18 +73,11 @@ Under the hood, Arrow tracks most of the visible and invisible relations between
 Arrow knows that you have such jumps, so it prevents you from removing that *used or referred* node,
 unless you remove or change all the other *user or dependent* nodes first.
 
-This is called Continuum Safety.
+We call this Continuum Safety.
 
 You may experience it when the UI doesn't let you delete some nodes, macros, variables or characters.
 You can check which nodes are depended on any resource
 by looking for `Referrers` and/or `locate` button(s) in the respective tab of the inspector.
+> If there is no dependent node, those buttons may not show up.
 
-> If there is no dependent node, the `Referrers` will not show up.
-
-> CAUTION!
->
-> At the time Arrow doesn't care about exposed variables in content-oriented nodes.
-> It means if you use `{variable}` parsing, you're responsible for part of your continuum safety.
->
-> Albeit the feature is planned.
 
