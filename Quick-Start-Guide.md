@@ -55,13 +55,17 @@ via the `Preferences` panel.
 Right Click on the Grid, to insert new nodes.
 From this popup menu you can also copy, cut, paste or delete selected nodes.
 
-> Right clicking on the nodes won't select or deselect them.
+> Right clicking on the graph nodes won't select or deselect them.
 > It's considered as a normal right click on the grid.
 
 You can change play/execution order of nodes by connecting their slots
 (small circles attached to them.)
 
 > Position of nodes on the Grid won't affect the order of execution.
+
+**Quick node insertion**:
+Create a connection (incoming or outgoing) to an empty space on the grid,
+then from the opened popup, insert the node type you want (double-click or enter.)
 
 
 ## Node Inspection
