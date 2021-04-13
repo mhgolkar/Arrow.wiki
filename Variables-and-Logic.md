@@ -39,6 +39,12 @@ We can modify current value of any variable using variable modifier nodes:
     > Arrow only recognize integers as number,
     > so during operations such as division, the fraction is always dropped in the result.
 
++ `Generator` nodes can create and set value for any variable in the runtime.
+
+    > There are different methods for value generation, depending on the target variable's type.
+    > Each of these methods has a set of options/rules that define how the value is created.
+    > For example, an integer can be made randomly from a range and may be limited to odd or even numbers.
+
 
 ## Variable Parsing (Templating)
 

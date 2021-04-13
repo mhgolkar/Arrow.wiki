@@ -68,7 +68,7 @@ Here you may use an instance of `Interaction`.
 
 Macros are reusable scenes.
 
-You instantiate a macro and use it in other scene(s) via `Macro_Use` nodes
+You instantiate a macro and use it in other scenes via `Macro_Use` nodes
 as many times as you like (somehow like functions.)
 
 For example, when you want to check if the hero is still alive after every combat.
