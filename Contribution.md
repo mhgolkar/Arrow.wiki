@@ -1,11 +1,6 @@
 
 Thanks a lot for helping Arrow grow.
 
-I work on Arrow on a schedule.
-Some features may already be under development,
-so *please discuss the matter before pull request*,
-otherwise there is a big chance we may work on the same task at the same time.
-
 
 ## Help Wanted
 

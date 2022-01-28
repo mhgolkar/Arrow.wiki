@@ -30,6 +30,7 @@ when user inspects another node or deselects the current one by clicking on the 
 
 ## Grid (Graph) & Editor
 
++ `CTRL + Arrow-Keys` moves selected nodes on the (focused) grid
 + `CTRL + W` deselects nodes all
 + `CTRL + Q` or `F3` focuses on the query (search) input
 + `CTRL + 2` locates the next match on the grid
@@ -53,4 +54,5 @@ Following shortcuts are to launch the *Console* panel and play from:
 
 + `CTRL + S` to Save
 + `CTRL + D` to Take Snapshot
++ `CTRL + E` to quickly re-export (using path and format of the last export)
 
