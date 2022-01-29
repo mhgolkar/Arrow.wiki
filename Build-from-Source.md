@@ -1,5 +1,5 @@
 Arrow is open-source and developed using [Godot Engine](https://godotengine.org/)
-(^ 3.2.3  *Standard Version*.)
+3.x. (^ latest stable *Standard Version* to the time of each Arrow release.)
 
 You are free to use Godot editor to customize and re-build (export) Arrow as you wish.
 
