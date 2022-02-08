@@ -42,12 +42,10 @@ Press the `Arrow` menu button on the top-left corner and select `Preferences`.
 > it will be regarded as a new project.
 
 Projects are saved with `.arrow-project` file extension.
+Saved files are textual, formatted in `Json`.
 
-Since Arrow v1.0.1, users can choose
-whether saved data shall be formatted as textual (JSON) or binary (Godot variants),
-via the `Preferences` panel.
-> The default is textual.  
-> File extension remains the same `.arrow-project` and Arrow auto-detects them.
+> Unlike `Html` and `Json` (purged) export,
+> `.arrow-project` save files include editor meta data, and node notes.
 
 
 ## Nodes and Graphs
