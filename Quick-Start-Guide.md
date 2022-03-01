@@ -76,6 +76,7 @@ you can open a node in the *Node* tab of the *Inspector* panel by
 The parameters you can modify depends on type of the node;
 yet there are few common parameters:
 + UID: Name of the node which is editable but shall be *unique* throughout the project.
+    > These values are independent from resource-IDs that Arrow uses internally.
 + Node Notes: The arbitrary metadata you may add to any node (e.g. ToDo or Dev Notes.)
 + Skip: Deactivates the node without removing it.
 
@@ -170,6 +171,7 @@ in many programming languages and game engines
 to further develop your narrative
 and/or use it as a database of your game content.
 
+> Exported files may drop some meta-data and developer (node) notes.
 
 ## Extras
 

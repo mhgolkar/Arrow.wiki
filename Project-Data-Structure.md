@@ -1,5 +1,6 @@
 
-Arrow's saved data and exports has the same structure.
+Arrow's saved data and exports has the similar structure.
+> Exports may not include some meta-data or developer (node) notes, depending on the type.
 
 A project looks like this:
 
@@ -8,10 +9,20 @@ A project looks like this:
     "title": "The Project",
     "entry": 1, // The first node of the project to be played
     "meta": {
-        // Metadata
+        // Metadata including:
+        "authors": {
+                // (with at-least one pair of `AUID: Author-info`),
+                0: "Anonymous Contributor",
+        },
+        "epoch": null, // creation UTC timestamp of the project (in milliseconds.)
+        // 🡦 Resource identification system of Arrow depends on this value
+        // to create distributed unique IDs; It's advised *not to modify this value*.
+        // ...
+        
     },
-    "next_resource_seed": 112, // The next available UID
-    // and where all the nodes are :
+    // "next_resource_seed": <last-resource-id + 1>, // (deprecated!) the next available UID
+    // ...
+    // and finally where all the resources (such as scenes, nodes, variables, etc.) are:
 	"resources": {
         // ...
     }
@@ -103,7 +114,7 @@ At least one scene and one entry-node shall exist in every valid project, so the
 
 UIDs are set by Arrow and shall not be edited in the saved data (unless you really know what you're doing)
 
-Projects are *JSON-compatible*, so complex data types are converted in textual saves, imports and exports.
+Projects are *JSON-compatible*, so complex data types are converted on save, imports and exports.
 > e.g. Vector2(x,y) <-> Array[x,y]
 
 Generally, only one side of each graph connection (between nodes on the grid,) needs to keep the `io` data.
