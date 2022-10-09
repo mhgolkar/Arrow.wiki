@@ -14,13 +14,10 @@ pressing the `Save` button on the title-bar or via
 `Inspector (panel) > Project (tab) > New (menu button) > Save Current and Continue`.
 > Common [keyboard shortcut][shortcuts] `Ctrl + S` is also available.
 
-You'll be asked for a title and a file name.
+You'll be asked for a title and a file name.  
 New files will be created in the [work-directory].
 
-> Arrow comes with an exported demo project file called `demo_project.arrow` in JSON format.
-> As the name suggests, this file is a simple demonstration of what we can do in Arrow.
-
-> To import and list a project from the file-system use:
+> To import and list a project from file-system use:  
 > `Inspector (panel) > Project (tab) > New (menu button) > Import Project File`.
 
 
