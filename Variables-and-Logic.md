@@ -1,61 +1,65 @@
-**Arrow as a game engine!**
 
-Although Arrow is premised to be a narrative design tool for interactive storytelling.
-It has tools which push it more towards being an engine for textual games (e.g. text adventures.)
-Tools including variables, user input prompts, variable modifiers and conditional nodes,
-help developers to introduce logic to their Arrow games, with no coding.
-In this document, we review these tools.
+Arrow comes with rich sets of features that make it a very useful tool
+for production of text-heavy games (e.g. adventures, RPGs, etc.)
+besides design and development of interactive narratives.
+
+*Variables* and nodes such as [User-Input], [Variable-Update], [Condition], etc.,
+are some of these features, helping developers to introduce logic to their projects,
+with no coding.
+
+In this document, we review some of these features.
+> For more information check out respective documentations.
+> Also browse documentation on *[Characters]* and their tags for other interesting possibilities.
 
 
-## Variables
+## Basics
 
 There are three kinds of variables in Arrow:
-+ Numbers (num) which hold an integer.
-+ Booleans (bool) which hold a binary state (i.e. `True` or `False.)
-+ Strings (str) which hold text.
 
-Variables in Arrow are global, so every scene, content and node can access to their value.
++ Numbers (num) which hold an integer
++ Booleans (bool) which hold a binary state (i.e. `True` or `False`)
++ Strings (str) which hold text
 
-To create a variable switch to the respective tab in the `Inspector` panel.
+Variables in Arrow are global to the document,
+so every scene and node can access to their value.
+
+To create a variable switch to the respective tab in the *Inspector* panel.
+> You may need to use arrow buttons on the top-right corner of the panel to move the tab into view.
+
 You can create and modify initial value of any variable there,
 but remember, to keep changes, you need to press the `set` button.
-> You may need to use arrow buttons on the top-right corner of the panel to move the tab into view.
 
 
 ## Variable Modification
 
-We can modify current value of any variable using variable modifier nodes:
+We can modify current value of any variable in runtime, using modifier nodes:
 
-+ `User_Input` nodes show a prompt message (question) to the user,
-   and replace current value of their target variable with the input they get from the player.
++ [User-Input] nodes show customizable prompt messages and input controls (with validation),
+then replace current value of their target variable with the input they receive from the player.
 
-+ `Variable_Update` nodes modify current value of their target variable.
++ [Variable-Update] nodes modify current value of their target variable.
+Any variable type has its own set of operations and type-casting is not supported.    
+Some operations accept another variable as the right-hand side of the formula;
+in that case if you select the same variable, the initial value of the variable will be used as rhs.
 
-    > Any variable type has its own set of operations and type-casting is not supported.
-    
-    > Some operations accept another variable as the right-hand side of the formula,
-    > in that case if you select the same variable, the initial value of the variable will be used as rhs.
-    
-    > Arrow only recognize integers as number,
-    > so during operations such as division, the fraction is always dropped in the result.
-
-+ `Generator` nodes can create and set value for any variable in the runtime.
-
-    > There are different methods for value generation, depending on the target variable's type.
-    > Each of these methods has a set of options/rules that define how the value is created.
-    > For example, an integer can be made randomly from a range and may be limited to odd or even numbers.
++ [Generator] nodes can create and set value for any variable in the runtime.
+There are different methods for value generation, depending on the target variable's type.
+Each of these methods has a set of editable options/rules that define how the value is created.
+For example, an integer can be made randomly from a range and may be limited to odd or even numbers.
 
 
-## Variable Parsing (Templating)
+## Variable Exposure (Parsing)
 
-To expose a variable in content-oriented node-types including `Dialog`, `Interaction`, `Content`, etc.
-place the variable name in curly brackets (e.g. `{HERO_NAME}`.)
-When such nodes are being played,
-the Arrow console and compatible runtimes will replace it with current value of the variable.
+To expose a variable in textual node-types including [Dialog], [Interaction], [Content], etc.
+use the variable's name in curly brackets (i.e. a mustache placeholder resembling `{variable_name}`).
+When such nodes are being played, the Arrow console and any compatible runtime
+will replace them with current value of the variable.
+
+In other words:
 
 ```
 Hi {HERO_NAME}!
-I'm RxD{ROBOT_CODE}; your robotic guide ...
+I'm RxD{ROBOT_CODE}, your robotic guide.
 ```
 
 will be translated to following,
@@ -64,46 +68,69 @@ and `ROBOT_CODE` (num) is `7` :
 
 ```
 Hi Luke!
-I'm RxD7; your robotic guide ...
+I'm RxD7, your robotic guide.
 ```
 
-> You can use any name for your variables,
-> though editor may modify it a little to make it exposure safe
-> (i.e. removing curly brackets, and dots.)
+> You can generally use any name or convention for your variables,
+> though editor may modify it a little, replacing some characters to make it exposure safe
+> (i.e. removing curly brackets, dots, etc.)
 
-> To make things smoother, since v1.2.0, if you rename a variable
-> Arrow *will* change all the instance of the exposed variable for you automatically.
+> Thanks to Continuum Safety under the hood, if you rename a variable,
+> Arrow revises all its exposures for you automatically.
 
 
 ## Condition Nodes
 
-`Condition` nodes compare current value of their target variable
-to a specified value,
-to current value of another variable
-or to the initial value of the variable itself.
+[Condition] nodes compare current value of their target variables
+
++ to a specified value,
++ to current value of another variable
++ or to the initial value of the variable itself
+
+in runtime.
 
 Condition nodes compare current state of their target variables using type-specific operators.
 For example a number can be checked if it's lesser or equal to another number,
-but type-casting is not supported so you can't compare numbers to strings or booleans
+while strings can be checked for their length or matching a pattern.
+In other words, type-casting is not supported so you can't compare numbers to strings or booleans
 (e.g. `0` can't be compared with `false`.)
 
 
 ## Usage
 
 Adding logic to your Arrow adventures, can advance them to higher levels of interactivity.
-Yet you may not need them everywhere.
+Yet you may not need Variables and their modifiers or check nodes everywhere.
 
-Recommended approach is to use Arrow's [navigation tools](./navigation-and-plot-management) to control
-sequences of events, as much as possible. These tools are much easier to use and maintain.
+Recommended approach is to use Arrow's [navigation] features to control sequences of events,
+as much as possible. These features are much easier to use and maintain, and are much more performant.
 
 Take advantage of logic when the story needs to control some values such as inventory, score, etc.
-For example, you can define HP (health points) variables for your players and update them after each combat.
-Then you may use `condition` nodes to see whether they are still alive (HP > 0)
-or you need to `jump` to the afterlife scene to resurrect them.
+For example, you can define HP (health points) variables for your players or characters
+and update them after each combat; then you may use [Condition] nodes to see whether they are still alive
+(i.e. `HP > 0`) or you need to [Jump] the player to the afterlife scene and resurrect them!
 
-> Bonus Tip!
-> If you intend to check a variable many times in your story,
-> create a `Macro` and reuse it as many times as you like via `Macro_Use` nodes.
-> Macro_Use nodes play their target Macros which are reusable scenes.
-> A Macro being played can jump to any other scene or finish without jump to continue the parent scene.
+> Quick Tip!  
+> If you intend to check a variable many times in your story, or need a repeatable block of logic,
+> create a Macro and reuse it as many times as you like via [Macro-Use] nodes.
 
+
+## See also:
+
++ [Characters] and their Tags
+    > For another interesting way to introduce logic.
+
+
+
+<!-- relative -->
+[User-Input]: ./user-input
+[Variable-Update]: ./variable-update
+[Generator]: ./generator
+[Condition]: ./condition
+[Characters]: ./characters
+[Dialog]: ./dialog
+[Interaction]: ./interaction
+[Content]: ./content
+[navigation]: ./navigation-and-plot-management
+[Jump]: ./jump
+[project-organization]: ./project-organization
+[Macro-Use]: ./macro-use
