@@ -164,7 +164,6 @@ Two methods was implemented to allow Arrow users choose what fits their workflow
     All parameters of this algorithm can be changed from *Authors* panel of the editor.
     
     > Click on the *Authors* button form Project tab of the Inspector to access the panel.
-    >> If your project is old and uses `seed` it is hidden and the old (legacy) algorithm will be used.
     
     From *Authors* panel, you can define multiple contributors
     and assign each of them a *unique author identifier* (AUID).

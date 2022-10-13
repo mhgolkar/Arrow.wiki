@@ -41,8 +41,9 @@ A project file looks like this:
         "remote": {},
     },
     // ...
-    // Local incremental (legacy) UID tracker:
-    // "next_resource_seed": 3, // if exists in a project, nodes will be identified by an incremental serial.
+    // Local incremental UID tracker (deprecated):
+    // > If exists, we move this global seed to the author `0` on chapter `0` for backward compatibility.
+    // "next_resource_seed": <int>,
     // ...
     // And finally where all the resources (such as scenes, nodes, variables, etc.) are:
 	"resources": {
@@ -74,7 +75,7 @@ There are our main resource types:
 All the resources are sorted by UIDs, grouped under their respective types, in the `resources` tree.
 Following pseudo-code shows their overall structure:
 
-```JSON
+```JS
 {
     // ...,
     "resources": {
