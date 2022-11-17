@@ -6,8 +6,9 @@ although the name might be a little misrepresenting.
 
 This design together with playability option, makes Arrow conversation system much more flexible.
 
-Dialog nodes belong to a [Character].  
-The required `character` can also be Anonymous (`-1`), although it's not recommended.
+Dialog nodes belong to [Character]s.
+Their `character` fields can be Anonymous (`-1`) too,
+although it's not recommended.
 
 These nodes accept one or multiple lines.
 If optional `playable` parameter is `true` (or unset with default `true`)
@@ -26,6 +27,8 @@ otherwise a random line will be played.
 being played by user interaction or randomly.
 They consider it a deliberate designer/developer choice.
 Naturally a disconnected outgoing slot will end the branch (i.e. EOL).
+
++ Blank lines (i.e. with zero length) are not allowed.
 
 ### Use:
 

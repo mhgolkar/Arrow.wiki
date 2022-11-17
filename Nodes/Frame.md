@@ -4,7 +4,8 @@
 They are resizable rectangles that group other grid nodes covered under their surface area.
 
 Frames have a `label` to provide information on their purpose or contents,
-as well as `width`, `height` and a `color` defining their visual appearance and function.
+as well as a `rect` (i.e. [width, height]), and a `color`
+defining their visual appearance and function.
 
 ### Conventions:
 

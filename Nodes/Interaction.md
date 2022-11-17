@@ -1,5 +1,5 @@
 
-*Interaction* node is textual mean of branching and navigation.
+*Interaction* node is a textual mean of branching and navigation.
 
 This node type has a set of `actions`,
 that will be presented to players, as decisions they can make,

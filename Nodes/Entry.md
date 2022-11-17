@@ -11,7 +11,7 @@ can provide advantages, including the editor's checks needed for Continuum Safet
 
 They also have a `plaque` parameter, that helps identifying them easier.
 
-### Convention
+### Conventions:
 
 + Entry is an automatic node: it does not wait for user interaction.
 

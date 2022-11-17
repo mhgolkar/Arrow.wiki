@@ -1,5 +1,5 @@
 
-*Hub* nodes are very simple but useful navigation nodes, that merge multiple branches,
+*Hub* nodes are very simple but useful navigation nodes that merge multiple branches,
 by accepting multiple incoming connections (grid graph links)
 and playing to only one outgoing slot.
 
