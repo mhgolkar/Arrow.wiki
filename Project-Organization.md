@@ -436,15 +436,48 @@ This approach is really easy to implement and controllable from the editor (no n
 but a simple typo in a shared resource name, could make a mess in play-time,
 so you need to be extra cautious in that regard.
 
-Another way to tackle this is to have runtime handle resource updates normally with their UIDs.
+Another way is to have runtime handle resource updates normally with their UIDs.
 We just need to make sure that a resource has the same exact UID when used in another file.
 A tidy and clean way is to have a file or section (e.g. chapter `0` and/or author `0`) as the `base` or root.
 All global resources to be shared, are created first in this base and get a UID.
-We can then merge these resource blocks (using a diff-merge tool or by copy-pasting them) into other files.
+We can then merge these resource blocks into other files, using a diff-merge tool, manual edit,
+or cross-chapter resource transfer's reuse mode (read below).
 Because the base UIDs are not going to ever be creating in higher level chapters,
 we would expect no other resource overwriting them, and are fine handling them with their UIDs.
 This approach is pretty much name independent, and allows share and merge any resource type (including macros)
 but you need to process exposures using local resource names, and make sure they are not re-initialized unless desired.
+
+### Cross-Chapter Resource Transfer
+
+Arrow editor versions higher than `2.0.0` also support (experimental) resource merger.
+You can use `Ctrl + Shift + C` to pick up selected nodes from the grid. All the data needed
+for the merger including all the referenced resources (variables, characters, etc.)
+will be packed as well, into a JSON string that will be set into the OS clipboard.
+You can paste this chuck again to any other chapter's scene grid using `Ctrl + Shift + V`.  
+You can also transfer a whole scene/macro, a character or a variable using the same shortcuts,
+while focusing on the respective lists in the inspector panel.  
+When pasting, depending on the underlying circumstances, you may have one or some of following
+merger modes available:
+
++ **Reuse**:
+Keeps the source UIDs for all the resources imported to the destination, unless the UID is already taken.
+In latter case, if the resource is variable or character and inner types are similar,
+the destination resource will be used/referenced by the importing data and the transferred source will be ignored.
+Remainder of resources (including nodes, scenes and macros) get new UIDs from the destination chapter.
+  > This strategy is designed to share variables and characters, between chapters (instead of using a merger tool).
+  > It *does not update* the already shared resources, and is available only if the source and destination documents
+  > have different chapter-IDs.
+
++ **Recreate**:
+It is more like a full duplication. While preserving all the relations from the source,
+all the importing resources will be assigned new UIDs from the destination, even if their source UID is not taken.
+
+By default, imported data will be renamed (affixed), if their name is already used for another resource.
+
+In both strategies, if resources are pasted as a whole (into an inspector list),
+their hosting scenes (if any) will be recreated. Pasting on the grid is different though;
+the selected nodes will be moved to the destination grid,
+and empty scenes (those having only their entry and not referenced) will be dropped.
 
 
 
