@@ -26,8 +26,8 @@ It specially targets text wall displays, if it is the way your runtime shows con
 
 ### Conventions:
 
-+  Skipped Content nodes print no text and automatically play the next node
-(regardless of `auto` parameter).
++ Skipped Content nodes take no action (print no text, do not clear the page),
+and automatically play the next node (regardless of `auto` and `clear` parameters).
 
 + Both title and content body views are expected to support minimal *BBCode* styling.
 

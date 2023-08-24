@@ -28,8 +28,8 @@ It specially targets text wall displays, if it is the way your runtime shows con
 
 ### Conventions:
 
-+  Skipped Monolog nodes print no text and automatically play the next node
-(regardless of `auto` parameter).
++ Skipped Monolog nodes take no action (print no text, do not clear the page),
+and automatically play the next node (regardless of `auto` and `clear` parameters).
 
 + Monolog text views are expected to support minimal *BBCode* styling.
 
