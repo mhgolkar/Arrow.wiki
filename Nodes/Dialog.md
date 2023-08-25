@@ -17,7 +17,8 @@ otherwise a random line will be played.
 
 ### Conventions:
 
-+ If skipped Dialog nodes play the first connected outgoing slot.
++ If skipped Dialog nodes play the first connected outgoing slot
+or the first one anyway if there is no connection.
 
 + Dialog lines are expected to support minimal *BBCode* styling.
 

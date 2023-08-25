@@ -66,6 +66,8 @@ There are a set of very common and useful built-in node types as well, including
 
 [Tag-Edit](./tag-edit)
 
+[Tag-Match](./tag-match)
+
 [Tag-Pass](./tag-pass)
 
 [User-Input](./user-input)

@@ -5,7 +5,7 @@ In addition to issues and code contributions,
 you can also help Arrow to grow specially in following fields:
 
 
-## Independent Integration & Runtime Projects
+## Integration & Runtime Projects
 
 An official browser-based (a.k.a. [HTML-JS][runtime-html-js]) runtime
 is currently available and bundled with the editor.

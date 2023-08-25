@@ -66,8 +66,8 @@ We could have an all different scene if none of those tags where set.
 > This is completely your choice, use any approach you find fitting your workflow.
 
 > Quick Tip!  
-> If you intend to check for an event again and again, with complex (multi-pass) logic,
-> consider creating a Macro and utilizing [Macro-Use] nodes.
+> If you intend to check for an event again and again, with complex non-binary logic,
+> consider creating a Macro and utilizing [Macro-Use] nodes and/or [Tag-Match]s with multiple patterns.
 
 > Check out [Characters] documentation,
 > for more information about Tags and their other exciting uses.
@@ -81,6 +81,8 @@ We could have an all different scene if none of those tags where set.
     > Another alternative for game-state and event management.
 + [Tag-Edit]
     > To dynamically create, remove or manipulate tags.
++ [Tag-Match]
+    > To create non-binary event gates, similar to a switch statement.
 
 
 
@@ -88,6 +90,7 @@ We could have an all different scene if none of those tags where set.
 [navigation]: ./navigation-and-plot-management
 [Characters]: ./characters
 [Tag-Edit]: ./tag-edit
+[Tag-Match]: ./tag-match
 [Dialog]: ./dialog
 [Variables]: ./variables-and-logic
 [Variable-Update]: ./variable-update

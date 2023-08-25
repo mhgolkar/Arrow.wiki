@@ -58,6 +58,8 @@ if the hero has all mights (tag-keys) to pass.
     > To learn more about tag wizardry.
 + [Variables], [Variable-Update] & [Condition]
     > Another alternative for game-state and event management.
++ [Tag-Match]
+    > To create non-binary event gates, similar to a switch statement.
 + [Tag-Pass]
     > To create binary event gates, comparing collections of tags.
 
@@ -66,6 +68,7 @@ if the hero has all mights (tag-keys) to pass.
 <!-- relative -->
 [Characters]: ./characters
 [Variables]: ./variables-and-logic
+[Tag-Match]: ./tag-match
 [Tag-Pass]: ./tag-pass
 [Variable-Update]: ./variable-update
 [Condition]: ./condition
