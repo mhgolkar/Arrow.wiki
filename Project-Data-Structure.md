@@ -87,7 +87,7 @@ Following pseudo-code shows their overall structure:
                     int<uid>: { // <Resource UID of the (child) node in the scene>
                         "offset": [int<x>, int<y>], // (position on the grid)
                         "skip": bool'optional,
-                        "io": [ // (list of the node's _outgoing_ connections)
+                        "io": [ // (list of the node's _outgoing_ connections, *not sorted*)
                             [ int<from_uid>, int<from_slot>, int<to_uid>, int<to_slot> ],
                             ...
                         ],
