@@ -17,6 +17,8 @@ to potentially alter their path forward and narrative outcomes.
 
 + [Variable] and [Character]-Tag exposure is supported in Interaction choices (actions).
 
++ Blank actions (i.e. with zero length) are not allowed.
+
 ### Use:
 
 From just a behavioral point of view,

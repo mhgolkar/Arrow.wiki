@@ -21,7 +21,7 @@ and is also used to display that value in the patterns list.
 
 + Blank tag keys and unset or invalid characters are not allowed and render the node invalid.
 
-+ Wen the node is invalid, or no pattern matches, the node does end the plot line (EOL).
++ When the node is invalid, or no pattern matches, the node does end the plot line (EOL).
 Check out [Use] section if you need a wildcard pattern passing anyway.
 
 ### Use:
