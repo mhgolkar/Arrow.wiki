@@ -20,12 +20,12 @@ Frames are added to the grid like other nodes.
 
 They can be resized from their bottom-right corner.
 
-They can also be temporarily collapsed using a button on their top-right corner,
-allowing users to access nodes covered by them easier.
+Frame nodes try to move and stay behind their wrapped nodes on mouse leave.
+They can also be temporarily collapsed using a button on their top-right corner.
 
 Frame nodes move independently.
-To move all their contents as well, use `Ctrl + Alt + Double-Click` on their top bar,
-or surface where no other node is covered.
+To move all their contents as well, use `Ctrl + Alt + Double-Click`
+on their top bar or surface where no other node is covered.
 
 `Alt + Double-Click` on a covered node will select that very node.
 Together with `Ctrl` you can select multiple covered nodes.
