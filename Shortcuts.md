@@ -31,6 +31,17 @@ Since Arrow v1.1.0, new *Auto Node Update* feature is added to the *Quick Prefer
 > Quick Note:  
 > re-selecting a node will *reset* modified parameters to the latest kept state.
 
+### Item Lists
+
+Item lists which offer move or sort functions (e.g. *Dialog* and *Interaction* lists),
+would also support following shortcuts:
+
++ `Home` moves selected items to the top
++ `End` moves selected items to the end
++ `PageUp` or `Ctrl + Up` moves selected items up
++ `PageDown` or `Ctrl + Down` moves selected items down
++ `Delete` removes selected items if allowed
+
 
 ## Grid (Graph) & Editor
 
