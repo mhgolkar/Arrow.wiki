@@ -1,47 +1,48 @@
-Arrow accepts following command-line arguments:
 
+Arrow executable accepts following command-line arguments:
 
-## --manual
++ **`--manual`**
 
-Shows a brief manual similar to this document.
+  Shows a brief manual similar to this document.
 
++ **`--config-dir`**
 
-## --config-dir
+  Arrow keeps user preferences in a file named `.arrow.config`.
+  It is auto-generated and looked for in `res://` or `user://` directory,
+  depending on a few factors such as file access permission.
 
-Tells Arrow to search for a configuration file in the directory path that follows it.
+  This argument can change where Arrow prioritizes to save or load a configuration file, for example:
 
-```shell
-$ Arrow --config-dir '/home/user/.config'
-```
+  ```shell
+  $ Arrow --config-dir '/home/USER/.config/'
+  ```
+  
+  > Absolute paths and Godot relative paths (starting with `res://` or `user://`) are valid and supported.
 
-> The configuration file is called `config.arrow` and will be auto detected.
+  Arrow will create a default config file if it does not exist, but will not create the directory.
+  Arrow uses default (hardcoded) configurations, if no config file is found or could be created.
 
-Absolute paths and Godot relative paths (i.e. `res://` or `user://`) are valid.
+  > **Caution!**  
+  > Arrow config file's format and name has changed in different major releases.
+  > Trying to re-cycle a configuration file created by older generations
+  > (e.g. renaming a v2.x `config.arrow` to a v3.x `.arrow.config`)
+  > *will cause unexpected behavior*.
 
-> Arrow will create a default config file if it does not exist,
-> but will not create the directory.
-> Arrow uses default (hardcoded) configurations,
-> if no config file is found or could be created.
++ **`--sandbox`**
 
+  The editor runs with default configurations in sandbox mode,
+  and no `.arrow.config` file will be generated automatically.
 
-## --sandbox
++ **`--work-dir`**
 
-The editor runs in sandbox mode with default configurations.
+  Arrow's convention is to consider each work directory a project divided to multiple `.arrow` chapter documents.
+  In other words Arrow editor only uses one particular directory at a time to save and reload `.arrow` files.
+  By default the directory is `user://`; but it can be changed from preferences panel or using this argument.
 
-In sandbox-mode, no `arrow.config` file will be generated automatically.
+  ```shell
+  $ Arrow --work-dir '/home/USER/my_arrow_adventures'
+  ```
 
+  > Absolute paths and Godot relative paths (starting with `res://` or `user://`) are valid.
 
-## --work-dir
-
-Tells Arrow to use the directory path that follows, for project management.
-
-> Arrow is designed to consider each work directory an independent workspace
-> with its own `projects.arrow` listing file.
-
-```shell
-$ Arrow --work-dir '/home/user/my_arrow_adventures'
-```
-
-Absolute paths and Godot relative paths (i.e. `res://` or `user://`) are valid.
-
-> Arrow will not create the directory if it doesn't exist.
+  > Arrow will not create the directory if it doesn't exist.

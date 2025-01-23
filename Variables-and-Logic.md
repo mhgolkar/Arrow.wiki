@@ -1,15 +1,16 @@
 
-Arrow comes with rich sets of features that make it a very useful tool
-for production of text-heavy games (e.g. adventures, RPGs, etc.)
-besides design and development of interactive narratives.
+Arrow comes with a wide variety of features that make it a powerful tool for
+design and development of non-linear interactive documents for many creative purposes 
+specially production of story-rich games.
 
 *Variables* and nodes such as [User-Input], [Variable-Update], [Condition], etc.,
 are some of these features, helping developers to introduce logic to their projects,
-with no coding.
+within a fully visual development environment.
 
-In this document, we review some of these features.
-> For more information check out respective documentations.
-> Also browse documentation on *[Characters]* and their tags for other interesting possibilities.
+In this document, we review the most important features that help extending the logic side of your work.
+
+> Make sure to check wiki pages on [built-in nodes][builtin-nodes] as well.
+> Also browse documentation on *[Characters]* to know more about their interesting potentials.
 
 
 ## Basics
@@ -20,14 +21,15 @@ There are three kinds of variables in Arrow:
 + Booleans (bool) which hold a binary state (i.e. `True` or `False`)
 + Strings (str) which hold text
 
-Variables in Arrow are global to the document,
-so every scene and node can access to their value.
+Variables in Arrow are global to the document, so every scene and node can read or write them.
 
 To create a variable switch to the respective tab in the *Inspector* panel.
-> You may need to use arrow buttons on the top-right corner of the panel to move the tab into view.
+
+> You may need to use arrow buttons on top-right corner of the tab-bar
+> to bring other tabs into view, or use the selector button on the panel's titlebar.
 
 You can create and modify initial value of any variable there,
-but remember, to keep changes, you need to press the `set` button.
+but remember, you need to press the `set` button to keep changes.
 
 
 ## Variable Modification
@@ -50,19 +52,19 @@ For example, an integer can be made randomly from a range and may be limited to 
 
 ## Variable Exposure (Parsing)
 
-To expose a variable in textual node-types including [Dialog], [Interaction], [Content], etc.
-use the variable's name in curly brackets (i.e. a mustache placeholder resembling `{variable_name}`).
+To expose a variable in node-types with text fields including [Dialog], [Interaction], [Content], etc.
+use the variable's name in curly brackets, that is a mustache placeholder resembling `{variable_name}`.
 When such nodes are being played, the Arrow console and any compatible runtime
 will replace them with current value of the variable.
 
-In other words:
+Take the following piece of text content as an example:
 
 ```
 Hi {HERO_NAME}!
 I'm RxD{ROBOT_CODE}, your robotic guide.
 ```
 
-will be translated to following,
+It will be translated to the next block,
 if current value of `HERO_NAME` (str) is `Luke`
 and `ROBOT_CODE` (num) is `7` :
 
@@ -71,9 +73,11 @@ Hi Luke!
 I'm RxD7, your robotic guide.
 ```
 
-> You can generally use any name or convention for your variables,
-> though editor may modify it a little, replacing some characters to make it exposure safe
-> (i.e. removing curly brackets, dots, etc.)
+Generally speaking, naming variables is your decision to make.
+We suggest adhering to a convention, like always using meaningful names in snake_case.
+Yet Arrow editor may force a few limitation to your variable names.
+It may replacing some characters to make names exposure safe, namely to avoid curly brackets, dots, and similar,
+or affix names with extra characters (by default an underscore `_`) to prevent duplication.
 
 > Thanks to Continuum Safety under the hood, if you rename a variable,
 > Arrow revises all its exposures for you automatically.
@@ -89,17 +93,17 @@ I'm RxD7, your robotic guide.
 
 in runtime.
 
-Condition nodes compare current state of their target variables using type-specific operators.
-For example a number can be checked if it's lesser or equal to another number,
-while strings can be checked for their length or matching a pattern.
-In other words, type-casting is not supported so you can't compare numbers to strings or booleans
-(e.g. `0` can't be compared with `false`.)
+Condition nodes compare current state of their target variables using typed operators.
+For example a number can be checked if it's greater, lesser or equal to another number,
+while strings can be checked for their length or matching a pattern;
+but we can't compare a number with a boolean or string even the number's text representation.
+In other words, automatic parsing or type-casting is not supported.
 
 
 ## Usage
 
 Adding logic to your Arrow adventures, can advance them to higher levels of interactivity.
-Yet you may not need Variables and their modifiers or check nodes everywhere.
+Yet you may not need Variables, their modifiers or conditions everywhere.
 
 Recommended approach is to use Arrow's [navigation] features to control sequences of events,
 as much as possible. These features are much easier to use and maintain, and are much more performant.
@@ -107,7 +111,7 @@ as much as possible. These features are much easier to use and maintain, and are
 Take advantage of logic when the story needs to control some values such as inventory, score, etc.
 For example, you can define HP (health points) variables for your players or characters
 and update them after each combat; then you may use [Condition] nodes to see whether they are still alive
-(i.e. `HP > 0`) or you need to [Jump] the player to the afterlife scene and resurrect them!
+(`HP > 0`) or you need to [Jump] the player to the afterlife scene and resurrect them!
 
 > Quick Tip!  
 > If you intend to check a variable many times in your story, or need a repeatable block of logic,
@@ -116,12 +120,12 @@ and update them after each combat; then you may use [Condition] nodes to see whe
 
 ## See also:
 
-+ [Characters] and their Tags
-    > For another interesting way to introduce logic.
++ [Characters] for their interesting ways of extending game logic with tags.
 
 
 
-<!-- relative -->
+<!-- References -->
+[builtin-nodes]: ./home#built-in-nodes
 [User-Input]: ./user-input
 [Variable-Update]: ./variable-update
 [Generator]: ./generator
